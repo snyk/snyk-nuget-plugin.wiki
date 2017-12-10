@@ -1,3 +1,5 @@
+see api [here](https://docs.microsoft.com/en-us/nuget/api/search-query-service-resource)
+
 Start by taking a package, for example: `NUnit.Runners`. (knowing the version we want, we can skip this step)
 Insert it into this url:
 ```
